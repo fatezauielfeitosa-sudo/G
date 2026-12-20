@@ -1,0 +1,7 @@
+Flask==3.0.2
+apache-beam[gcp]==2.55.0
+google-cloud-aiplatform==1.46.0
+gunicorn==21.2.0
+pandas==2.2.1
+tensorflow==2.16.1
+Werkzeug==3.0.2
