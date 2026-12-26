@@ -36,7 +36,7 @@ def upgrade_instance(
     request = notebooks_v2.UpgradeInstanceRequest(name=name)
 
     try:
-        operation = client.upgrade_instance(request=request)
+        operation = client.upgrade_instance(request=re)
         print(f"Waiting for operation to complete: {operation.operation.name}")
         response = operation.result(timeout=600)
         print(f"Resource ID: {response.name}")
