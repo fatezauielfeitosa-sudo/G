@@ -16,6 +16,7 @@ Check out some of the samples found on this repository on the [Google Cloud Samp
     git clone https://github.com/GoogleCloudPlatform/python-docs-samples.git
     ```
 
+
 1. Obtain authentication credentials.
 
     Create local credentials by running the following command and following the
