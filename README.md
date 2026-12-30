@@ -63,4 +63,4 @@ Contributions welcome! See the [Contributing Guide](CONTRIBUTING.md).
 [cloud]: https://cloud.google.com/
 [cloud_python_setup]: https://cloud.google.com/python/setup
 [auth_command]: https://cloud.google.com/sdk/gcloud/reference/beta/auth/application-default/login
-[gcp_auth]: https://cloud.google.com/docs/authentication#projects_and_resources
+[gcp_auth]: https://cloud.google.com/docs/authentication#projects_and_resources 
